@@ -14,7 +14,7 @@ The files here are a snapshot (see `updated` in `index.json`). The newest copy i
 ## Use it
 
 ```bash
-pip install "git+https://github.com/aisovereign/sovereign-ai-index#subdirectory=python"
+pip install ai-sovereign
 ```
 
 ## How countries are ranked

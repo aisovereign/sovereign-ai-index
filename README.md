@@ -15,6 +15,7 @@ The files here are a snapshot (see `updated` in `index.json`). The newest copy i
 
 ```bash
 pip install ai-sovereign
+npm install ai-sovereign
 ```
 
 ## How countries are ranked

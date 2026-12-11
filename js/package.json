@@ -1,0 +1,14 @@
+{
+  "name": "ai-sovereign",
+  "version": "0.1.0",
+  "description": "Which countries and labs build the AI the world actually uses: the Sovereign AI Index for JavaScript.",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "engines": { "node": ">=18" },
+  "keywords": ["ai", "sovereign-ai", "llm", "dataset", "rankings", "huggingface"],
+  "homepage": "https://ai-sovereign.com/sovereign-ai",
+  "repository": { "type": "git", "url": "git+https://github.com/aisovereign/sovereign-ai-index.git" },
+  "author": "AI-Sovereign <hello@ai-sovereign.com>",
+  "license": "MIT"
+}

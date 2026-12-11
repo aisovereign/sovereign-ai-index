@@ -29,3 +29,5 @@ A lab missing or mapped to the wrong country? Open an issue with a public source
 ## Licence and citation
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "AI-Sovereign" with a link to https://ai-sovereign.com
+
+Cite the December 2026 snapshot: AI-Sovereign (2026). Sovereign AI Index. Zenodo. https://doi.org/10.5281/zenodo.25090943
